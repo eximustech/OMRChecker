@@ -1,3 +1,10 @@
+# Installation commands on EximusEdu Server
+
+```
+$ python3 -m venv /var/omr-venv
+$ sudo “/var/omr-venv/bin/python” -m pip install -r requirements.txt
+```
+
 # OMR Checker
 
 Read OMR sheets fast and accurately using a scanner 🖨 or your phone 🤳.
