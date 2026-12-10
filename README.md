@@ -1,8 +1,17 @@
 # Installation commands on EximusEdu Server
 
+We'll be installing the application at the path `/var`:
+
 ```
+$ sudo su
+$ cd /var
+$ wget -O master.zip https://codeload.github.com/eximustech/OMRChecker/zip/refs/heads/master
+$ unzip master.zip
+$ rm -f master.zip
+$ mv OMRChecker-master/ omr-checker
 $ python3 -m venv /var/omr-venv
-$ sudo “/var/omr-venv/bin/python” -m pip install -r requirements.txt
+$ cd /var/omr-checker
+$ /var/omr-venv/bin/python -m pip install -r requirements.txt
 ```
 
 # OMR Checker
